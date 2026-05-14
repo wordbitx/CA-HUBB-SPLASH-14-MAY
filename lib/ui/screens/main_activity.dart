@@ -198,11 +198,12 @@ class MainActivityState extends State<MainActivity> {
 
   @override
   Widget build(BuildContext context) {
+    
     return AnnotatedRegion(
+      
       value: UiUtils.getSystemUiOverlayStyle(
         context: context,
-        statusBarColor: context.color.primaryColor,
-      ),
+statusBarColor: const Color(0xFF0F172A),      ),
       child: PopScope(
         canPop: false,
         onPopInvokedWithResult: (didPop, result) {
@@ -225,6 +226,8 @@ class MainActivityState extends State<MainActivity> {
           }
         },
         child: Scaffold(
+extendBody: true,
+extendBodyBehindAppBar: true,
           backgroundColor: Colors.transparent,
           bottomNavigationBar: CustomBottomNavigationBar(
             controller: _bottomNavigationController,
